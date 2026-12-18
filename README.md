@@ -15,7 +15,7 @@ Don't take them too serious. As most of it is my thoughts written down by Claude
 
 "The Triangle Grid: Mirrors, Flips and Half-Turn", trying to put the Geometry in Geometry of Interaction in the literal sense.
 
-"Space, Noise and Records: A Language Vision" is a vague idea of a programming language with heavy influence from 'Stellogen' from 'Boris Eng'.
+"Space, Noise and Records: A Language Vision" is a vague idea of a programming language with heavy influence from 'Stellogen' by 'Boris Eng'.
 
 "The Field Structure" And early idea which is indefinite on hold.
 
